@@ -1,0 +1,55 @@
+# ===============================================
+# Android Studio & Gradle
+# ===============================================
+
+# Generated build folders
+.gradle/
+build/
+app/build/
+
+# Local configuration files
+local.properties
+
+# IDE-specific configuration files
+.idea/
+*.iml
+*.hprof
+*.keystore
+*.jks
+
+# Gradle Wrapper
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio caches and logs
+.DS_Store
+captures/
+.cxx/
+*.log
+
+# ===============================================
+# Build Artifacts
+# ===============================================
+
+# APKs, AABs, and other outputs
+*.apk
+*.aab
+*.ap_
+*.apks
+*.jar
+*.war
+*.ear
+
+# ===============================================
+# Google Services
+# ===============================================
+
+# Google Services file can contain sensitive information
+google-services.json
+
+# ===============================================
+# Operating System Files
+# ===============================================
+# Thumbs.db
+# ehthumbs.db
+# Desktop.ini
+# $RECYCLE.BIN/
